@@ -1,0 +1,133 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32px 16px;
+}
+
+.card {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(23, 32, 51, 0.12);
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #245cdb;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+}
+
+.hero p:last-child {
+  margin-bottom: 0;
+  color: #526078;
+}
+
+.search-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #b7c1d3;
+  border-radius: 10px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #245cdb;
+  box-shadow: 0 0 0 3px rgba(36, 92, 219, 0.15);
+}
+
+.status,
+.result-count {
+  margin: 18px 0 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: #edf2fb;
+}
+
+.error {
+  color: #8f1d22;
+  background: #fff0f0;
+}
+
+.success {
+  color: #176a3a;
+  background: #eaf8ef;
+}
+
+.university-list {
+  display: grid;
+  gap: 16px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.university-card {
+  padding: 18px;
+  border: 1px solid #dbe2ef;
+  border-left: 5px solid #245cdb;
+  border-radius: 10px;
+}
+
+.university-card h2 {
+  margin-top: 0;
+  color: #173a87;
+  font-size: 1.25rem;
+}
+
+.university-card p {
+  margin: 6px 0;
+}
+
+.university-card a {
+  display: inline-block;
+  margin-top: 8px;
+  color: #245cdb;
+  font-weight: 700;
+}
+
+@media (min-width: 720px) {
+  .university-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
